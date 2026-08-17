@@ -21,8 +21,7 @@ Welcome to my digital portfolio! Here you can find verification links to courses
 | 📚 Course Name | 🏢 Platform | 📅 Date | ✅ Status | Link |
 | :--- | :--- | :--- | :--- | :--- |
 | **The Python Generation for Beginners** | Stepik | 2026 | Verified | [https://stepik.org/cert/3126744](#) |
-| **The Python generation for advanced users** | Stepik | 2026 | Verified | [
-https://stepik.org/cert/3261570](#) |
+| **The Python generation for advanced users** | Stepik | 2026 | Verified | [https://stepik.org/cert/3261570](#) |
 | **The Python generation for professionals** | Stepik | 2026 | Verified | [https://stepik.org/cert/3320738](#) |
 
 *(Add more rows as you complete new courses!)*
